@@ -1,4 +1,4 @@
-## Hi there 👋 <imgsrc="https://github.com/identicons/m1la555.png"/>
+## Hi there 👋 <img src="https://github.com/identicons/m1la555.png"/>
 
 <!--
 **m1la555/m1la555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
